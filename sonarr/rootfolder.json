@@ -1,0 +1,15 @@
+[
+  {
+    "path": "/media/TV",
+    "accessible": true,
+    "freeSpace": 1461625872384,
+    "unmappedFolders": [
+      {
+        "name": "Star Trek - Voyager",
+        "path": "/media/TV/Star Trek - Voyager",
+        "relativePath": "Star Trek - Voyager"
+      }
+    ],
+    "id": 11
+  }
+]

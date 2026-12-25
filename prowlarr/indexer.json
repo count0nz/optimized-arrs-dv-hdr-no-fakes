@@ -1,0 +1,4491 @@
+[
+  {
+    "indexerUrls": [
+      "https://bigfangroup.org/",
+      "https://www.freebfg.org/"
+    ],
+    "legacyUrls": [],
+    "definitionName": "bigfangroup",
+    "description": "BigFANGroup is a RUSSIAN Public Torrent Tracker for MOVIES / TV",
+    "language": "ru-RU",
+    "encoding": "Cyrillic (Windows)",
+    "enable": true,
+    "redirect": false,
+    "supportsRss": true,
+    "supportsSearch": true,
+    "supportsRedirect": false,
+    "supportsPagination": false,
+    "appProfileId": 1,
+    "protocol": "torrent",
+    "privacy": "public",
+    "capabilities": {
+      "limitsMax": 100,
+      "limitsDefault": 100,
+      "categories": [
+        {
+          "id": 2000,
+          "name": "Movies",
+          "subCategories": [
+            {
+              "id": 2060,
+              "name": "Movies/3D",
+              "subCategories": []
+            },
+            {
+              "id": 2010,
+              "name": "Movies/Foreign",
+              "subCategories": []
+            },
+            {
+              "id": 2040,
+              "name": "Movies/HD",
+              "subCategories": []
+            },
+            {
+              "id": 2070,
+              "name": "Movies/DVD",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 100051,
+          "name": "3D",
+          "subCategories": []
+        },
+        {
+          "id": 5000,
+          "name": "TV",
+          "subCategories": [
+            {
+              "id": 5080,
+              "name": "TV/Documentary",
+              "subCategories": []
+            },
+            {
+              "id": 5060,
+              "name": "TV/Sport",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 100012,
+          "name": "\u0410\u043d\u0438\u043c\u0430\u0446\u0438\u044f",
+          "subCategories": []
+        },
+        {
+          "id": 3000,
+          "name": "Audio",
+          "subCategories": [
+            {
+              "id": 3030,
+              "name": "Audio/Audiobook",
+              "subCategories": []
+            },
+            {
+              "id": 3020,
+              "name": "Audio/Video",
+              "subCategories": []
+            },
+            {
+              "id": 3060,
+              "name": "Audio/Foreign",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 100035,
+          "name": "\u0410\u0443\u0434\u0438\u043e-\u043a\u043d\u0438\u0433\u0438",
+          "subCategories": []
+        },
+        {
+          "id": 100013,
+          "name": "\u0411\u043e\u0435\u0432\u0438\u043a",
+          "subCategories": []
+        },
+        {
+          "id": 100052,
+          "name": "\u0411\u0438\u043e\u0433\u0440\u0430\u0444\u0438\u044f",
+          "subCategories": []
+        },
+        {
+          "id": 100033,
+          "name": "\u0412\u043e\u0435\u043d\u043d\u044b\u0439",
+          "subCategories": []
+        },
+        {
+          "id": 100045,
+          "name": "\u0412\u0438\u0434\u0435\u043e\u043a\u043b\u0438\u043f\u044b",
+          "subCategories": []
+        },
+        {
+          "id": 100048,
+          "name": "\u0412\u0435\u0441\u0442\u0435\u0440\u043d",
+          "subCategories": []
+        },
+        {
+          "id": 100021,
+          "name": "\u0414\u0440\u0430\u043c\u0430",
+          "subCategories": []
+        },
+        {
+          "id": 100032,
+          "name": "\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u0430\u043b\u044c\u043d\u044b\u0439",
+          "subCategories": []
+        },
+        {
+          "id": 100039,
+          "name": "\u0414\u0435\u0442\u0435\u043a\u0442\u0438\u0432",
+          "subCategories": []
+        },
+        {
+          "id": 100044,
+          "name": "\u0417\u0430\u0440\u0443\u0431\u0435\u0436\u043d\u0430\u044f \u043c\u0443\u0437\u044b\u043a\u0430",
+          "subCategories": []
+        },
+        {
+          "id": 4000,
+          "name": "PC",
+          "subCategories": [
+            {
+              "id": 4050,
+              "name": "PC/Games",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 100005,
+          "name": "\u0418\u0433\u0440\u044b",
+          "subCategories": []
+        },
+        {
+          "id": 100028,
+          "name": "\u0418\u0441\u0442\u043e\u0440\u0438\u0447\u0435\u0441\u043a\u0438\u0439",
+          "subCategories": []
+        },
+        {
+          "id": 100018,
+          "name": "\u041a\u0430\u0442\u0430\u0441\u0442\u0440\u043e\u0444\u0430",
+          "subCategories": []
+        },
+        {
+          "id": 100024,
+          "name": "\u041a\u043e\u043c\u0435\u0434\u0438\u044f",
+          "subCategories": []
+        },
+        {
+          "id": 100036,
+          "name": "\u041a\u0440\u0438\u043c\u0438\u043d\u0430\u043b",
+          "subCategories": []
+        },
+        {
+          "id": 7000,
+          "name": "Books",
+          "subCategories": []
+        },
+        {
+          "id": 100038,
+          "name": "\u041a\u043d\u0438\u0433\u0438 \u0438 \u0436\u0443\u0440\u043d\u0430\u043b\u044b",
+          "subCategories": []
+        },
+        {
+          "id": 100053,
+          "name": "\u041a\u043b\u0430\u0441\u0441\u0438\u043a\u0430",
+          "subCategories": []
+        },
+        {
+          "id": 100054,
+          "name": "\u041a\u043b\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u043c\u0443\u0437\u044b\u043a\u0430",
+          "subCategories": []
+        },
+        {
+          "id": 100019,
+          "name": "\u041c\u0435\u043b\u043e\u0434\u0440\u0430\u043c\u0430",
+          "subCategories": []
+        },
+        {
+          "id": 100020,
+          "name": "\u041c\u0443\u043b\u044c\u0442\u0444\u0438\u043b\u044c\u043c",
+          "subCategories": []
+        },
+        {
+          "id": 100031,
+          "name": "\u041c\u0438\u0441\u0442\u0438\u043a\u0430",
+          "subCategories": []
+        },
+        {
+          "id": 100046,
+          "name": "\u041c\u0443\u0437. \u0441\u0431\u043e\u0440\u043d\u0438\u043a\u0438",
+          "subCategories": []
+        },
+        {
+          "id": 100029,
+          "name": "\u041d\u0430\u0448\u0435 \u043a\u0438\u043d\u043e",
+          "subCategories": []
+        },
+        {
+          "id": 100049,
+          "name": "\u041d\u0430\u0443\u0447\u043d\u043e-\u043f\u043e\u043f\u0443\u043b\u044f\u0440\u043d\u043e\u0435",
+          "subCategories": []
+        },
+        {
+          "id": 100050,
+          "name": "\u041d\u043e\u0432\u043e\u0441\u0442\u0438",
+          "subCategories": []
+        },
+        {
+          "id": 100027,
+          "name": "\u041f\u0440\u0438\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u044f",
+          "subCategories": []
+        },
+        {
+          "id": 8000,
+          "name": "Other",
+          "subCategories": []
+        },
+        {
+          "id": 100009,
+          "name": "\u0420\u0430\u0437\u043d\u043e\u0435",
+          "subCategories": []
+        },
+        {
+          "id": 100043,
+          "name": "\u0420\u0443\u0441\u0441\u043a\u0430\u044f \u043c\u0443\u0437\u044b\u043a\u0430",
+          "subCategories": []
+        },
+        {
+          "id": 100001,
+          "name": "\u0421\u043e\u0444\u0442",
+          "subCategories": []
+        },
+        {
+          "id": 100011,
+          "name": "\u0421\u0435\u0440\u0438\u0430\u043b\u044b",
+          "subCategories": []
+        },
+        {
+          "id": 100037,
+          "name": "\u0421\u043f\u043e\u0440\u0442",
+          "subCategories": []
+        },
+        {
+          "id": 100047,
+          "name": "\u0421\u043a\u0430\u0437\u043a\u0438",
+          "subCategories": []
+        },
+        {
+          "id": 100055,
+          "name": "\u0421\u0430\u0443\u043d\u0434\u0442\u0440\u0435\u043a",
+          "subCategories": []
+        },
+        {
+          "id": 100025,
+          "name": "\u0422\u0412-\u0448\u043e\u0443",
+          "subCategories": []
+        },
+        {
+          "id": 100022,
+          "name": "\u0422\u0440\u0438\u043b\u043b\u0435\u0440",
+          "subCategories": []
+        },
+        {
+          "id": 100026,
+          "name": "\u0423\u0436\u0430\u0441\u044b",
+          "subCategories": []
+        },
+        {
+          "id": 100023,
+          "name": "\u0424\u0430\u043d\u0442\u0430\u0441\u0442\u0438\u043a\u0430",
+          "subCategories": []
+        },
+        {
+          "id": 100030,
+          "name": "\u0424\u044d\u043d\u0442\u0430\u0437\u0438",
+          "subCategories": []
+        },
+        {
+          "id": 6000,
+          "name": "XXX",
+          "subCategories": []
+        },
+        {
+          "id": 100042,
+          "name": "\u042d\u0440\u043e\u0442\u0438\u043a\u0430",
+          "subCategories": []
+        },
+        {
+          "id": 100014,
+          "name": "HDTV",
+          "subCategories": []
+        },
+        {
+          "id": 100015,
+          "name": "DVD",
+          "subCategories": []
+        }
+      ],
+      "supportsRawSearch": false,
+      "searchParams": [
+        "q",
+        "q"
+      ],
+      "tvSearchParams": [
+        "q",
+        "season",
+        "ep"
+      ],
+      "movieSearchParams": [
+        "q"
+      ],
+      "musicSearchParams": [
+        "q"
+      ],
+      "bookSearchParams": [
+        "q"
+      ]
+    },
+    "priority": 25,
+    "downloadClientId": 0,
+    "added": "2026-04-02T08:45:57Z",
+    "sortName": "bigfangroup",
+    "name": "BigFANGroup",
+    "fields": [
+      {
+        "order": 0,
+        "name": "definitionFile",
+        "value": "bigfangroup",
+        "type": "textbox",
+        "advanced": false,
+        "hidden": "hidden",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 1,
+        "name": "baseUrl",
+        "label": "Base Url",
+        "helpText": "Select which base url Prowlarr will use for requests to the site",
+        "type": "select",
+        "advanced": false,
+        "selectOptionsProviderAction": "getUrls",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 2,
+        "name": "baseSettings.queryLimit",
+        "label": "Query Limit",
+        "helpText": "The number of max queries as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 3,
+        "name": "baseSettings.grabLimit",
+        "label": "Grab Limit",
+        "helpText": "The number of max grabs as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 4,
+        "name": "baseSettings.limitsUnit",
+        "label": "Limits Unit",
+        "helpText": "The unit of time for counting limits per indexer",
+        "value": 0,
+        "type": "select",
+        "advanced": true,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "Day",
+            "order": 0,
+            "hint": "(0)"
+          },
+          {
+            "value": 1,
+            "name": "Hour",
+            "order": 1,
+            "hint": "(1)"
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 5,
+        "name": "torrentBaseSettings.appMinimumSeeders",
+        "label": "Apps Minimum Seeders",
+        "helpText": "Minimum seeders required by the Applications for the indexer to grab, empty is Sync profile's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 6,
+        "name": "torrentBaseSettings.seedRatio",
+        "label": "Seed Ratio",
+        "helpText": "The ratio a torrent should reach before stopping, empty uses the download client's default. Ratio should be at least 1.0 and follow the indexers rules",
+        "type": "number",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": true
+      },
+      {
+        "order": 7,
+        "name": "torrentBaseSettings.seedTime",
+        "label": "Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a torrent should be seeded before stopping, empty uses the download client's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 8,
+        "name": "torrentBaseSettings.packSeedTime",
+        "label": "Pack Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a pack (season or discography) torrent should be seeded before stopping, empty is app's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 9,
+        "name": "torrentBaseSettings.preferMagnetUrl",
+        "label": "Prefer Magnet URL",
+        "helpText": "When enabled, this indexer will prefer the use of magnet URLs for grabs with fallback to torrent links",
+        "value": false,
+        "type": "checkbox",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 0,
+        "name": "stripcyrillic",
+        "label": "Strip Cyrillic Letters",
+        "value": false,
+        "type": "checkbox",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 1,
+        "name": "addrussiantotitle",
+        "label": "Add RUS to end of all titles to improve language detection by Sonarr and Radarr. Will cause English-only results to be misidentified.",
+        "value": false,
+        "type": "checkbox",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 2,
+        "name": "sort",
+        "label": "Sort requested from site",
+        "value": 0,
+        "type": "select",
+        "advanced": false,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "created",
+            "order": 0
+          },
+          {
+            "value": 1,
+            "name": "title",
+            "order": 0
+          },
+          {
+            "value": 2,
+            "name": "seeders",
+            "order": 0
+          },
+          {
+            "value": 3,
+            "name": "size",
+            "order": 0
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 3,
+        "name": "type",
+        "label": "Order requested from site",
+        "value": 1,
+        "type": "select",
+        "advanced": false,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "asc",
+            "order": 0
+          },
+          {
+            "value": 1,
+            "name": "desc",
+            "order": 0
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      }
+    ],
+    "implementationName": "Cardigann",
+    "implementation": "Cardigann",
+    "configContract": "CardigannSettings",
+    "infoLink": "https://wiki.servarr.com/prowlarr/supported-indexers#bigfangroup",
+    "tags": [],
+    "id": 22
+  },
+  {
+    "definitionName": "bitsearch",
+    "enable": true,
+    "redirect": false,
+    "supportsRss": true,
+    "supportsSearch": true,
+    "supportsRedirect": false,
+    "supportsPagination": false,
+    "appProfileId": 1,
+    "protocol": "torrent",
+    "privacy": "public",
+    "priority": 25,
+    "downloadClientId": 0,
+    "added": "2026-01-04T21:56:48Z",
+    "sortName": "bitsearch",
+    "name": "BitSearch",
+    "fields": [
+      {
+        "order": 0,
+        "name": "definitionFile",
+        "value": "bitsearch",
+        "type": "textbox",
+        "advanced": false,
+        "hidden": "hidden",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 1,
+        "name": "baseUrl",
+        "label": "Base Url",
+        "helpText": "Select which base url Prowlarr will use for requests to the site",
+        "type": "select",
+        "advanced": false,
+        "selectOptionsProviderAction": "getUrls",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 2,
+        "name": "baseSettings.queryLimit",
+        "label": "Query Limit",
+        "helpText": "The number of max queries as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 3,
+        "name": "baseSettings.grabLimit",
+        "label": "Grab Limit",
+        "helpText": "The number of max grabs as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 4,
+        "name": "baseSettings.limitsUnit",
+        "label": "Limits Unit",
+        "helpText": "The unit of time for counting limits per indexer",
+        "value": 0,
+        "type": "select",
+        "advanced": true,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "Day",
+            "order": 0,
+            "hint": "(0)"
+          },
+          {
+            "value": 1,
+            "name": "Hour",
+            "order": 1,
+            "hint": "(1)"
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 5,
+        "name": "torrentBaseSettings.appMinimumSeeders",
+        "label": "Apps Minimum Seeders",
+        "helpText": "Minimum seeders required by the Applications for the indexer to grab, empty is Sync profile's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 6,
+        "name": "torrentBaseSettings.seedRatio",
+        "label": "Seed Ratio",
+        "helpText": "The ratio a torrent should reach before stopping, empty uses the download client's default. Ratio should be at least 1.0 and follow the indexers rules",
+        "type": "number",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": true
+      },
+      {
+        "order": 7,
+        "name": "torrentBaseSettings.seedTime",
+        "label": "Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a torrent should be seeded before stopping, empty uses the download client's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 8,
+        "name": "torrentBaseSettings.packSeedTime",
+        "label": "Pack Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a pack (season or discography) torrent should be seeded before stopping, empty is app's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 9,
+        "name": "torrentBaseSettings.preferMagnetUrl",
+        "label": "Prefer Magnet URL",
+        "helpText": "When enabled, this indexer will prefer the use of magnet URLs for grabs with fallback to torrent links",
+        "value": false,
+        "type": "checkbox",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      }
+    ],
+    "implementationName": "Cardigann",
+    "implementation": "Cardigann",
+    "configContract": "CardigannSettings",
+    "infoLink": "https://wiki.servarr.com/prowlarr/supported-indexers#bitsearch",
+    "tags": [],
+    "id": 19
+  },
+  {
+    "definitionName": "demonoid-clone",
+    "enable": true,
+    "redirect": false,
+    "supportsRss": true,
+    "supportsSearch": true,
+    "supportsRedirect": false,
+    "supportsPagination": false,
+    "appProfileId": 1,
+    "protocol": "torrent",
+    "privacy": "public",
+    "priority": 25,
+    "downloadClientId": 0,
+    "added": "2026-04-02T08:46:16Z",
+    "sortName": "demonoid clone",
+    "name": "Demonoid Clone",
+    "fields": [
+      {
+        "order": 0,
+        "name": "definitionFile",
+        "value": "demonoid-clone",
+        "type": "textbox",
+        "advanced": false,
+        "hidden": "hidden",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 1,
+        "name": "baseUrl",
+        "label": "Base Url",
+        "helpText": "Select which base url Prowlarr will use for requests to the site",
+        "type": "select",
+        "advanced": false,
+        "selectOptionsProviderAction": "getUrls",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 2,
+        "name": "baseSettings.queryLimit",
+        "label": "Query Limit",
+        "helpText": "The number of max queries as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 3,
+        "name": "baseSettings.grabLimit",
+        "label": "Grab Limit",
+        "helpText": "The number of max grabs as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 4,
+        "name": "baseSettings.limitsUnit",
+        "label": "Limits Unit",
+        "helpText": "The unit of time for counting limits per indexer",
+        "value": 0,
+        "type": "select",
+        "advanced": true,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "Day",
+            "order": 0,
+            "hint": "(0)"
+          },
+          {
+            "value": 1,
+            "name": "Hour",
+            "order": 1,
+            "hint": "(1)"
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 5,
+        "name": "torrentBaseSettings.appMinimumSeeders",
+        "label": "Apps Minimum Seeders",
+        "helpText": "Minimum seeders required by the Applications for the indexer to grab, empty is Sync profile's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 6,
+        "name": "torrentBaseSettings.seedRatio",
+        "label": "Seed Ratio",
+        "helpText": "The ratio a torrent should reach before stopping, empty uses the download client's default. Ratio should be at least 1.0 and follow the indexers rules",
+        "type": "number",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": true
+      },
+      {
+        "order": 7,
+        "name": "torrentBaseSettings.seedTime",
+        "label": "Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a torrent should be seeded before stopping, empty uses the download client's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 8,
+        "name": "torrentBaseSettings.packSeedTime",
+        "label": "Pack Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a pack (season or discography) torrent should be seeded before stopping, empty is app's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 9,
+        "name": "torrentBaseSettings.preferMagnetUrl",
+        "label": "Prefer Magnet URL",
+        "helpText": "When enabled, this indexer will prefer the use of magnet URLs for grabs with fallback to torrent links",
+        "value": false,
+        "type": "checkbox",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      }
+    ],
+    "implementationName": "Cardigann",
+    "implementation": "Cardigann",
+    "configContract": "CardigannSettings",
+    "infoLink": "https://wiki.servarr.com/prowlarr/supported-indexers#demonoid-clone",
+    "tags": [],
+    "id": 23
+  },
+  {
+    "definitionName": "elitetorrent-wf",
+    "enable": true,
+    "redirect": false,
+    "supportsRss": true,
+    "supportsSearch": true,
+    "supportsRedirect": false,
+    "supportsPagination": false,
+    "appProfileId": 1,
+    "protocol": "torrent",
+    "privacy": "public",
+    "priority": 25,
+    "downloadClientId": 0,
+    "added": "2026-04-02T08:46:34Z",
+    "sortName": "elitetorrent wf",
+    "name": "Elitetorrent-wf",
+    "fields": [
+      {
+        "order": 0,
+        "name": "definitionFile",
+        "value": "elitetorrent-wf",
+        "type": "textbox",
+        "advanced": false,
+        "hidden": "hidden",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 1,
+        "name": "baseUrl",
+        "label": "Base Url",
+        "helpText": "Select which base url Prowlarr will use for requests to the site",
+        "type": "select",
+        "advanced": false,
+        "selectOptionsProviderAction": "getUrls",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 2,
+        "name": "baseSettings.queryLimit",
+        "label": "Query Limit",
+        "helpText": "The number of max queries as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 3,
+        "name": "baseSettings.grabLimit",
+        "label": "Grab Limit",
+        "helpText": "The number of max grabs as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 4,
+        "name": "baseSettings.limitsUnit",
+        "label": "Limits Unit",
+        "helpText": "The unit of time for counting limits per indexer",
+        "value": 0,
+        "type": "select",
+        "advanced": true,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "Day",
+            "order": 0,
+            "hint": "(0)"
+          },
+          {
+            "value": 1,
+            "name": "Hour",
+            "order": 1,
+            "hint": "(1)"
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 5,
+        "name": "torrentBaseSettings.appMinimumSeeders",
+        "label": "Apps Minimum Seeders",
+        "helpText": "Minimum seeders required by the Applications for the indexer to grab, empty is Sync profile's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 6,
+        "name": "torrentBaseSettings.seedRatio",
+        "label": "Seed Ratio",
+        "helpText": "The ratio a torrent should reach before stopping, empty uses the download client's default. Ratio should be at least 1.0 and follow the indexers rules",
+        "type": "number",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": true
+      },
+      {
+        "order": 7,
+        "name": "torrentBaseSettings.seedTime",
+        "label": "Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a torrent should be seeded before stopping, empty uses the download client's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 8,
+        "name": "torrentBaseSettings.packSeedTime",
+        "label": "Pack Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a pack (season or discography) torrent should be seeded before stopping, empty is app's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 9,
+        "name": "torrentBaseSettings.preferMagnetUrl",
+        "label": "Prefer Magnet URL",
+        "helpText": "When enabled, this indexer will prefer the use of magnet URLs for grabs with fallback to torrent links",
+        "value": false,
+        "type": "checkbox",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      }
+    ],
+    "implementationName": "Cardigann",
+    "implementation": "Cardigann",
+    "configContract": "CardigannSettings",
+    "infoLink": "https://wiki.servarr.com/prowlarr/supported-indexers#elitetorrent-wf",
+    "tags": [],
+    "id": 24
+  },
+  {
+    "indexerUrls": [
+      "https://eztvx.to/",
+      "https://eztv.wf/",
+      "https://eztv.tf/",
+      "https://eztv.yt/",
+      "https://eztv1.xyz/"
+    ],
+    "legacyUrls": [
+      "https://eztv.ag/",
+      "https://eztv.it/",
+      "https://eztv.ch/",
+      "https://eztv.io/",
+      "https://eztv.re/",
+      "https://eztv.li/",
+      "https://eztv.mrunblock.bond/",
+      "https://eztv.nocensor.cloud/",
+      "https://eztv.unblockninja.com/",
+      "https://eztv.ninjaproxy1.com/",
+      "https://eztv.proxyninja.org/",
+      "https://eztv.abcproxy.org/",
+      "https://eztv.unblockit.download/"
+    ],
+    "definitionName": "eztv",
+    "description": "EZTV is a Public torrent site for TV shows",
+    "language": "en-US",
+    "encoding": "Unicode (UTF-8)",
+    "enable": true,
+    "redirect": false,
+    "supportsRss": true,
+    "supportsSearch": true,
+    "supportsRedirect": false,
+    "supportsPagination": false,
+    "appProfileId": 1,
+    "protocol": "torrent",
+    "privacy": "public",
+    "capabilities": {
+      "limitsMax": 100,
+      "limitsDefault": 100,
+      "categories": [
+        {
+          "id": 5000,
+          "name": "TV",
+          "subCategories": []
+        }
+      ],
+      "supportsRawSearch": false,
+      "searchParams": [
+        "q",
+        "q"
+      ],
+      "tvSearchParams": [
+        "q",
+        "season",
+        "ep"
+      ],
+      "movieSearchParams": [],
+      "musicSearchParams": [],
+      "bookSearchParams": []
+    },
+    "priority": 25,
+    "downloadClientId": 0,
+    "added": "2024-02-17T08:35:40Z",
+    "sortName": "eztv",
+    "name": "EZTV",
+    "fields": [
+      {
+        "order": 0,
+        "name": "definitionFile",
+        "value": "eztv",
+        "type": "textbox",
+        "advanced": false,
+        "hidden": "hidden",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 1,
+        "name": "baseUrl",
+        "label": "Base Url",
+        "helpText": "Select which base url Prowlarr will use for requests to the site",
+        "type": "select",
+        "advanced": false,
+        "selectOptionsProviderAction": "getUrls",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 2,
+        "name": "baseSettings.queryLimit",
+        "label": "Query Limit",
+        "helpText": "The number of max queries as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 3,
+        "name": "baseSettings.grabLimit",
+        "label": "Grab Limit",
+        "helpText": "The number of max grabs as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 4,
+        "name": "baseSettings.limitsUnit",
+        "label": "Limits Unit",
+        "helpText": "The unit of time for counting limits per indexer",
+        "value": 0,
+        "type": "select",
+        "advanced": true,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "Day",
+            "order": 0,
+            "hint": "(0)"
+          },
+          {
+            "value": 1,
+            "name": "Hour",
+            "order": 1,
+            "hint": "(1)"
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 5,
+        "name": "torrentBaseSettings.appMinimumSeeders",
+        "label": "Apps Minimum Seeders",
+        "helpText": "Minimum seeders required by the Applications for the indexer to grab, empty is Sync profile's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 6,
+        "name": "torrentBaseSettings.seedRatio",
+        "label": "Seed Ratio",
+        "helpText": "The ratio a torrent should reach before stopping, empty uses the download client's default. Ratio should be at least 1.0 and follow the indexers rules",
+        "type": "number",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": true
+      },
+      {
+        "order": 7,
+        "name": "torrentBaseSettings.seedTime",
+        "label": "Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a torrent should be seeded before stopping, empty uses the download client's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 8,
+        "name": "torrentBaseSettings.packSeedTime",
+        "label": "Pack Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a pack (season or discography) torrent should be seeded before stopping, empty is app's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 9,
+        "name": "torrentBaseSettings.preferMagnetUrl",
+        "label": "Prefer Magnet URL",
+        "helpText": "When enabled, this indexer will prefer the use of magnet URLs for grabs with fallback to torrent links",
+        "value": false,
+        "type": "checkbox",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 0,
+        "name": "info_flaresolverr",
+        "label": "FlareSolverr Info",
+        "helpLink": "https://wiki.servarr.com/prowlarr/faq#can-i-use-flaresolverr-indexers",
+        "value": "This site may use Cloudflare DDoS Protection, therefore Prowlarr requires <a href=\"https://wiki.servarr.com/prowlarr/faq#can-i-use-flaresolverr-indexers\" target=\"_blank\" rel=\"noreferrer\">FlareSolverr</a> to access it.",
+        "type": "info",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": false
+      }
+    ],
+    "implementationName": "Cardigann",
+    "implementation": "Cardigann",
+    "configContract": "CardigannSettings",
+    "infoLink": "https://wiki.servarr.com/prowlarr/supported-indexers#eztv",
+    "tags": [],
+    "id": 2
+  },
+  {
+    "indexerUrls": [
+      "https://kickasst.net/",
+      "https://kickasstorrents.bz/",
+      "https://kkickass.com/",
+      "https://kkat.net/",
+      "https://kickasstorrents.id/",
+      "https://thekat.cc/"
+    ],
+    "legacyUrls": [
+      "https://kickass.gg/",
+      "https://katcr.io/",
+      "https://thekat.nz/",
+      "https://thekat.se/",
+      "https://kat.how/",
+      "https://kat.li/",
+      "https://katcr.to/",
+      "https://kickasstorrent.cr/",
+      "https://kickasstorrents.unblockninja.com/",
+      "https://kickass-kat.com/",
+      "https://kickass.sh/",
+      "https://kattracker.com/",
+      "https://kickasshydra.dev/",
+      "https://kickasskat.org/",
+      "https://thekat.app/",
+      "https://kickass.ws/",
+      "https://kick4ss.com/"
+    ],
+    "definitionName": "kickasstorrents-ws",
+    "description": "kickasstorrents.ws is a Public KickAssTorrent clone for MOVIES / TV / GENERAL",
+    "language": "en-US",
+    "encoding": "Unicode (UTF-8)",
+    "enable": true,
+    "redirect": false,
+    "supportsRss": true,
+    "supportsSearch": true,
+    "supportsRedirect": false,
+    "supportsPagination": false,
+    "appProfileId": 1,
+    "protocol": "torrent",
+    "privacy": "public",
+    "capabilities": {
+      "limitsMax": 100,
+      "limitsDefault": 100,
+      "categories": [
+        {
+          "id": 4000,
+          "name": "PC",
+          "subCategories": []
+        },
+        {
+          "id": 165524,
+          "name": "Apps",
+          "subCategories": []
+        },
+        {
+          "id": 7000,
+          "name": "Books",
+          "subCategories": []
+        },
+        {
+          "id": 160714,
+          "name": "Books",
+          "subCategories": []
+        },
+        {
+          "id": 1000,
+          "name": "Console",
+          "subCategories": []
+        },
+        {
+          "id": 110205,
+          "name": "Games",
+          "subCategories": []
+        },
+        {
+          "id": 2000,
+          "name": "Movies",
+          "subCategories": []
+        },
+        {
+          "id": 112696,
+          "name": "Movies",
+          "subCategories": []
+        },
+        {
+          "id": 3000,
+          "name": "Audio",
+          "subCategories": []
+        },
+        {
+          "id": 100314,
+          "name": "Music",
+          "subCategories": []
+        },
+        {
+          "id": 8000,
+          "name": "Other",
+          "subCategories": []
+        },
+        {
+          "id": 138096,
+          "name": "Other",
+          "subCategories": []
+        },
+        {
+          "id": 5000,
+          "name": "TV",
+          "subCategories": []
+        },
+        {
+          "id": 103583,
+          "name": "TV",
+          "subCategories": []
+        },
+        {
+          "id": 6000,
+          "name": "XXX",
+          "subCategories": []
+        },
+        {
+          "id": 103510,
+          "name": "XXX",
+          "subCategories": []
+        }
+      ],
+      "supportsRawSearch": false,
+      "searchParams": [
+        "q",
+        "q"
+      ],
+      "tvSearchParams": [
+        "q",
+        "season",
+        "ep"
+      ],
+      "movieSearchParams": [
+        "q"
+      ],
+      "musicSearchParams": [
+        "q"
+      ],
+      "bookSearchParams": [
+        "q"
+      ]
+    },
+    "priority": 25,
+    "downloadClientId": 0,
+    "added": "2026-04-02T08:46:48Z",
+    "sortName": "kickasstorrents ws",
+    "name": "kickasstorrents.ws",
+    "fields": [
+      {
+        "order": 0,
+        "name": "definitionFile",
+        "value": "kickasstorrents-ws",
+        "type": "textbox",
+        "advanced": false,
+        "hidden": "hidden",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 1,
+        "name": "baseUrl",
+        "label": "Base Url",
+        "helpText": "Select which base url Prowlarr will use for requests to the site",
+        "type": "select",
+        "advanced": false,
+        "selectOptionsProviderAction": "getUrls",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 2,
+        "name": "baseSettings.queryLimit",
+        "label": "Query Limit",
+        "helpText": "The number of max queries as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 3,
+        "name": "baseSettings.grabLimit",
+        "label": "Grab Limit",
+        "helpText": "The number of max grabs as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 4,
+        "name": "baseSettings.limitsUnit",
+        "label": "Limits Unit",
+        "helpText": "The unit of time for counting limits per indexer",
+        "value": 0,
+        "type": "select",
+        "advanced": true,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "Day",
+            "order": 0,
+            "hint": "(0)"
+          },
+          {
+            "value": 1,
+            "name": "Hour",
+            "order": 1,
+            "hint": "(1)"
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 5,
+        "name": "torrentBaseSettings.appMinimumSeeders",
+        "label": "Apps Minimum Seeders",
+        "helpText": "Minimum seeders required by the Applications for the indexer to grab, empty is Sync profile's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 6,
+        "name": "torrentBaseSettings.seedRatio",
+        "label": "Seed Ratio",
+        "helpText": "The ratio a torrent should reach before stopping, empty uses the download client's default. Ratio should be at least 1.0 and follow the indexers rules",
+        "type": "number",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": true
+      },
+      {
+        "order": 7,
+        "name": "torrentBaseSettings.seedTime",
+        "label": "Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a torrent should be seeded before stopping, empty uses the download client's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 8,
+        "name": "torrentBaseSettings.packSeedTime",
+        "label": "Pack Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a pack (season or discography) torrent should be seeded before stopping, empty is app's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 9,
+        "name": "torrentBaseSettings.preferMagnetUrl",
+        "label": "Prefer Magnet URL",
+        "helpText": "When enabled, this indexer will prefer the use of magnet URLs for grabs with fallback to torrent links",
+        "value": false,
+        "type": "checkbox",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 0,
+        "name": "sort",
+        "label": "Sort requested from site",
+        "value": 2,
+        "type": "select",
+        "advanced": false,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "seeders",
+            "order": 0
+          },
+          {
+            "value": 1,
+            "name": "size",
+            "order": 0
+          },
+          {
+            "value": 2,
+            "name": "created",
+            "order": 0
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 1,
+        "name": "type",
+        "label": "Order requested from site",
+        "value": 1,
+        "type": "select",
+        "advanced": false,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "asc",
+            "order": 0
+          },
+          {
+            "value": 1,
+            "name": "desc",
+            "order": 0
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 2,
+        "name": "info_flaresolverr",
+        "label": "FlareSolverr Info",
+        "helpLink": "https://wiki.servarr.com/prowlarr/faq#can-i-use-flaresolverr-indexers",
+        "value": "This site may use Cloudflare DDoS Protection, therefore Prowlarr requires <a href=\"https://wiki.servarr.com/prowlarr/faq#can-i-use-flaresolverr-indexers\" target=\"_blank\" rel=\"noreferrer\">FlareSolverr</a> to access it.",
+        "type": "info",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": false
+      }
+    ],
+    "implementationName": "Cardigann",
+    "implementation": "Cardigann",
+    "configContract": "CardigannSettings",
+    "infoLink": "https://wiki.servarr.com/prowlarr/supported-indexers#kickasstorrents-ws",
+    "tags": [],
+    "id": 25
+  },
+  {
+    "indexerUrls": [
+      "https://www.limetorrents.fun/",
+      "https://limetorrents.ninjaproxy1.com/",
+      "https://limetorrents.proxyninja.org/",
+      "https://limetorrents.torrentbay.st/",
+      "https://limetorrents.torrentsbay.org/"
+    ],
+    "legacyUrls": [
+      "https://limetorrents.mrunblock.bond/",
+      "https://limetorrents.nocensor.cloud/",
+      "https://limetorrents.abcproxy.org/",
+      "https://limetorrents.unblockit.download/",
+      "https://www.limetorrents.lol/",
+      "https://limetorrents.unblockninja.com/",
+      "https://limetorrents.proxyninja.net/"
+    ],
+    "definitionName": "limetorrents",
+    "description": "LimeTorrents is a Public general torrent index with mostly verified torrents",
+    "language": "en-US",
+    "encoding": "Unicode (UTF-8)",
+    "enable": true,
+    "redirect": false,
+    "supportsRss": true,
+    "supportsSearch": true,
+    "supportsRedirect": false,
+    "supportsPagination": false,
+    "appProfileId": 1,
+    "protocol": "torrent",
+    "privacy": "public",
+    "capabilities": {
+      "limitsMax": 100,
+      "limitsDefault": 100,
+      "categories": [
+        {
+          "id": 5000,
+          "name": "TV",
+          "subCategories": [
+            {
+              "id": 5070,
+              "name": "TV/Anime",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 112972,
+          "name": "TV shows",
+          "subCategories": []
+        },
+        {
+          "id": 2000,
+          "name": "Movies",
+          "subCategories": []
+        },
+        {
+          "id": 100467,
+          "name": "Movies",
+          "subCategories": []
+        },
+        {
+          "id": 3000,
+          "name": "Audio",
+          "subCategories": []
+        },
+        {
+          "id": 104627,
+          "name": "Music",
+          "subCategories": []
+        },
+        {
+          "id": 1000,
+          "name": "Console",
+          "subCategories": []
+        },
+        {
+          "id": 136409,
+          "name": "Games",
+          "subCategories": []
+        },
+        {
+          "id": 4000,
+          "name": "PC",
+          "subCategories": [
+            {
+              "id": 4010,
+              "name": "PC/0day",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 151062,
+          "name": "Applications",
+          "subCategories": []
+        },
+        {
+          "id": 8000,
+          "name": "Other",
+          "subCategories": []
+        },
+        {
+          "id": 127246,
+          "name": "Other",
+          "subCategories": []
+        },
+        {
+          "id": 146065,
+          "name": "Anime",
+          "subCategories": []
+        },
+        {
+          "id": 7000,
+          "name": "Books",
+          "subCategories": [
+            {
+              "id": 7020,
+              "name": "Books/EBook",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 121527,
+          "name": "E-books",
+          "subCategories": []
+        }
+      ],
+      "supportsRawSearch": false,
+      "searchParams": [
+        "q",
+        "q"
+      ],
+      "tvSearchParams": [
+        "q",
+        "season",
+        "ep"
+      ],
+      "movieSearchParams": [
+        "q"
+      ],
+      "musicSearchParams": [
+        "q"
+      ],
+      "bookSearchParams": [
+        "q"
+      ]
+    },
+    "priority": 25,
+    "downloadClientId": 0,
+    "added": "2026-04-02T08:46:55Z",
+    "sortName": "limetorrents",
+    "name": "LimeTorrents",
+    "fields": [
+      {
+        "order": 0,
+        "name": "definitionFile",
+        "value": "limetorrents",
+        "type": "textbox",
+        "advanced": false,
+        "hidden": "hidden",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 1,
+        "name": "baseUrl",
+        "label": "Base Url",
+        "helpText": "Select which base url Prowlarr will use for requests to the site",
+        "type": "select",
+        "advanced": false,
+        "selectOptionsProviderAction": "getUrls",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 2,
+        "name": "baseSettings.queryLimit",
+        "label": "Query Limit",
+        "helpText": "The number of max queries as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 3,
+        "name": "baseSettings.grabLimit",
+        "label": "Grab Limit",
+        "helpText": "The number of max grabs as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 4,
+        "name": "baseSettings.limitsUnit",
+        "label": "Limits Unit",
+        "helpText": "The unit of time for counting limits per indexer",
+        "value": 0,
+        "type": "select",
+        "advanced": true,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "Day",
+            "order": 0,
+            "hint": "(0)"
+          },
+          {
+            "value": 1,
+            "name": "Hour",
+            "order": 1,
+            "hint": "(1)"
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 5,
+        "name": "torrentBaseSettings.appMinimumSeeders",
+        "label": "Apps Minimum Seeders",
+        "helpText": "Minimum seeders required by the Applications for the indexer to grab, empty is Sync profile's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 6,
+        "name": "torrentBaseSettings.seedRatio",
+        "label": "Seed Ratio",
+        "helpText": "The ratio a torrent should reach before stopping, empty uses the download client's default. Ratio should be at least 1.0 and follow the indexers rules",
+        "type": "number",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": true
+      },
+      {
+        "order": 7,
+        "name": "torrentBaseSettings.seedTime",
+        "label": "Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a torrent should be seeded before stopping, empty uses the download client's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 8,
+        "name": "torrentBaseSettings.packSeedTime",
+        "label": "Pack Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a pack (season or discography) torrent should be seeded before stopping, empty is app's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 9,
+        "name": "torrentBaseSettings.preferMagnetUrl",
+        "label": "Prefer Magnet URL",
+        "helpText": "When enabled, this indexer will prefer the use of magnet URLs for grabs with fallback to torrent links",
+        "value": false,
+        "type": "checkbox",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 0,
+        "name": "primarydownloadlink",
+        "label": "Primary Download link",
+        "value": 1,
+        "type": "select",
+        "advanced": false,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "iTorrents",
+            "order": 0
+          },
+          {
+            "value": 1,
+            "name": "magnet",
+            "order": 0
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 1,
+        "name": "fallbackdownloadlink",
+        "label": "Fallback Download link",
+        "value": 0,
+        "type": "select",
+        "advanced": false,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "iTorrents",
+            "order": 0
+          },
+          {
+            "value": 1,
+            "name": "magnet",
+            "order": 0
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 2,
+        "name": "info_download",
+        "label": "About the Download links",
+        "value": "As the .torrent download links on this site are known to fail from time to time, you can optionally set as a fallback an automatic alternate link.",
+        "type": "info",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 3,
+        "name": "sort",
+        "label": "Sort requested from site",
+        "value": 0,
+        "type": "select",
+        "advanced": false,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "created",
+            "order": 0
+          },
+          {
+            "value": 1,
+            "name": "seeders",
+            "order": 0
+          },
+          {
+            "value": 2,
+            "name": "size",
+            "order": 0
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 4,
+        "name": "info_category_8000",
+        "label": "About LimeTorrents Categories",
+        "value": "LimeTorrents only returns category <b>Other</b> in its <i>Keywordless</i> search results page.</br>To pass your apps' indexer TEST you will need to include the 8000(Other) category.",
+        "type": "info",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": false
+      }
+    ],
+    "implementationName": "Cardigann",
+    "implementation": "Cardigann",
+    "configContract": "CardigannSettings",
+    "infoLink": "https://wiki.servarr.com/prowlarr/supported-indexers#limetorrents",
+    "tags": [],
+    "id": 26
+  },
+  {
+    "definitionName": "moviesdvdr",
+    "enable": true,
+    "redirect": false,
+    "supportsRss": true,
+    "supportsSearch": true,
+    "supportsRedirect": false,
+    "supportsPagination": false,
+    "appProfileId": 1,
+    "protocol": "torrent",
+    "privacy": "public",
+    "priority": 25,
+    "downloadClientId": 0,
+    "added": "2026-01-04T03:56:25Z",
+    "sortName": "moviesdvdr",
+    "name": "MoviesDVDR",
+    "fields": [
+      {
+        "order": 0,
+        "name": "definitionFile",
+        "value": "moviesdvdr",
+        "type": "textbox",
+        "advanced": false,
+        "hidden": "hidden",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 1,
+        "name": "baseUrl",
+        "label": "Base Url",
+        "helpText": "Select which base url Prowlarr will use for requests to the site",
+        "type": "select",
+        "advanced": false,
+        "selectOptionsProviderAction": "getUrls",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 2,
+        "name": "baseSettings.queryLimit",
+        "label": "Query Limit",
+        "helpText": "The number of max queries as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 3,
+        "name": "baseSettings.grabLimit",
+        "label": "Grab Limit",
+        "helpText": "The number of max grabs as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 4,
+        "name": "baseSettings.limitsUnit",
+        "label": "Limits Unit",
+        "helpText": "The unit of time for counting limits per indexer",
+        "value": 0,
+        "type": "select",
+        "advanced": true,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "Day",
+            "order": 0,
+            "hint": "(0)"
+          },
+          {
+            "value": 1,
+            "name": "Hour",
+            "order": 1,
+            "hint": "(1)"
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 5,
+        "name": "torrentBaseSettings.appMinimumSeeders",
+        "label": "Apps Minimum Seeders",
+        "helpText": "Minimum seeders required by the Applications for the indexer to grab, empty is Sync profile's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 6,
+        "name": "torrentBaseSettings.seedRatio",
+        "label": "Seed Ratio",
+        "helpText": "The ratio a torrent should reach before stopping, empty uses the download client's default. Ratio should be at least 1.0 and follow the indexers rules",
+        "type": "number",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": true
+      },
+      {
+        "order": 7,
+        "name": "torrentBaseSettings.seedTime",
+        "label": "Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a torrent should be seeded before stopping, empty uses the download client's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 8,
+        "name": "torrentBaseSettings.packSeedTime",
+        "label": "Pack Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a pack (season or discography) torrent should be seeded before stopping, empty is app's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 9,
+        "name": "torrentBaseSettings.preferMagnetUrl",
+        "label": "Prefer Magnet URL",
+        "helpText": "When enabled, this indexer will prefer the use of magnet URLs for grabs with fallback to torrent links",
+        "value": false,
+        "type": "checkbox",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      }
+    ],
+    "implementationName": "Cardigann",
+    "implementation": "Cardigann",
+    "configContract": "CardigannSettings",
+    "infoLink": "https://wiki.servarr.com/prowlarr/supported-indexers#moviesdvdr",
+    "tags": [],
+    "id": 18
+  },
+  {
+    "indexerUrls": [
+      "https://thepiratebay.org/",
+      "https://thepiratebay.ninjaproxy1.com/",
+      "https://tpb.proxyninja.org/",
+      "https://thepiratebay.torrentbay.st/",
+      "https://mirrorbay.top/",
+      "https://thepiratebay0.org/",
+      "https://thepiratebay10.xyz/",
+      "https://pirateproxylive.org/",
+      "https://thehiddenbay.com/",
+      "https://thepiratebay.zone/",
+      "https://tpb.party/",
+      "https://piratebayproxy.live/",
+      "https://piratebay.live/",
+      "https://piratebay.party/",
+      "https://thepiratebay.party/",
+      "https://thepiratebay.cloud/",
+      "https://tpb.re/"
+    ],
+    "legacyUrls": [
+      "https://pirate-proxy.page/",
+      "https://5mins.shop/",
+      "https://tpb.surf/",
+      "https://tpb.monster/",
+      "https://thepiratebay.host/",
+      "https://piratetoday.xyz/",
+      "https://tpb.wtf/",
+      "https://piratebayo3klnzokct3wt5yyxb2vpebbuyjl7m623iaxmqhsd52coid.onion.ly/",
+      "https://piratebayo3klnzokct3wt5yyxb2vpebbuyjl7m623iaxmqhsd52coid.tor2web.to/",
+      "https://piratebayo3klnzokct3wt5yyxb2vpebbuyjl7m623iaxmqhsd52coid.tor2web.link/",
+      "https://tpb25.ukpass.co/",
+      "https://tpb29.ukpass.co/",
+      "https://piratenow.xyz/",
+      "https://pirate-proxy.ink/",
+      "https://proxifiedpiratebay.org/",
+      "https://unlockedpiratebay.com/",
+      "https://tpb.one/",
+      "https://piratebayorg.net/",
+      "https://tpbproxy.click/",
+      "https://pirateproxy.live/",
+      "https://ukpiratebay.org/",
+      "https://piratebay.by/",
+      "https://pirate-proxy.date/",
+      "https://thepirateproxy.net/",
+      "https://thepiratebay.abcproxy.org/",
+      "https://tpb.proxyninja.net/",
+      "https://tpb31.ukpass.co/",
+      "https://thepiratebay10.org/",
+      "https://pirate-proxy.africa/",
+      "https://5mins.eu/",
+      "https://piratebay.army/",
+      "https://tpb-visit.me/",
+      "https://pirate-proxy.ong/",
+      "https://thepiratebay.proxyninja.net/",
+      "https://thepiratebay.unblockninja.com/",
+      "https://tpb-proxy.xyz/",
+      "https://thepiratebaye.org/",
+      "https://tpb.skynetcloud.site/",
+      "https://tpirbay.site/",
+      "https://tpirbay.xyz/",
+      "https://tpirbay.top/",
+      "https://piratehaven.xyz/"
+    ],
+    "definitionName": "thepiratebay",
+    "description": "The Pirate Bay (TPB) is the galaxy\u2019s most resilient Public BitTorrent site",
+    "language": "en-US",
+    "encoding": "Unicode (UTF-8)",
+    "enable": true,
+    "redirect": false,
+    "supportsRss": true,
+    "supportsSearch": true,
+    "supportsRedirect": false,
+    "supportsPagination": false,
+    "appProfileId": 1,
+    "protocol": "torrent",
+    "privacy": "public",
+    "capabilities": {
+      "limitsMax": 100,
+      "limitsDefault": 100,
+      "categories": [
+        {
+          "id": 3000,
+          "name": "Audio",
+          "subCategories": [
+            {
+              "id": 3030,
+              "name": "Audio/Audiobook",
+              "subCategories": []
+            },
+            {
+              "id": 3040,
+              "name": "Audio/Lossless",
+              "subCategories": []
+            },
+            {
+              "id": 3050,
+              "name": "Audio/Other",
+              "subCategories": []
+            },
+            {
+              "id": 3020,
+              "name": "Audio/Video",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 100100,
+          "name": "Audio",
+          "subCategories": []
+        },
+        {
+          "id": 100101,
+          "name": "Music",
+          "subCategories": []
+        },
+        {
+          "id": 100102,
+          "name": "Audio Books",
+          "subCategories": []
+        },
+        {
+          "id": 100103,
+          "name": "Sound Clips",
+          "subCategories": []
+        },
+        {
+          "id": 100104,
+          "name": "FLAC",
+          "subCategories": []
+        },
+        {
+          "id": 100199,
+          "name": "Audio Other",
+          "subCategories": []
+        },
+        {
+          "id": 2000,
+          "name": "Movies",
+          "subCategories": [
+            {
+              "id": 2020,
+              "name": "Movies/Other",
+              "subCategories": []
+            },
+            {
+              "id": 2040,
+              "name": "Movies/HD",
+              "subCategories": []
+            },
+            {
+              "id": 2060,
+              "name": "Movies/3D",
+              "subCategories": []
+            },
+            {
+              "id": 2030,
+              "name": "Movies/SD",
+              "subCategories": []
+            },
+            {
+              "id": 2045,
+              "name": "Movies/UHD",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 100200,
+          "name": "Video",
+          "subCategories": []
+        },
+        {
+          "id": 100201,
+          "name": "Movies",
+          "subCategories": []
+        },
+        {
+          "id": 100202,
+          "name": "Movies DVDR",
+          "subCategories": []
+        },
+        {
+          "id": 100203,
+          "name": "Music Videos",
+          "subCategories": []
+        },
+        {
+          "id": 100204,
+          "name": "Movie Clips",
+          "subCategories": []
+        },
+        {
+          "id": 5000,
+          "name": "TV",
+          "subCategories": [
+            {
+              "id": 5050,
+              "name": "TV/Other",
+              "subCategories": []
+            },
+            {
+              "id": 5040,
+              "name": "TV/HD",
+              "subCategories": []
+            },
+            {
+              "id": 5045,
+              "name": "TV/UHD",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 100205,
+          "name": "TV Shows",
+          "subCategories": []
+        },
+        {
+          "id": 100206,
+          "name": "Handheld",
+          "subCategories": []
+        },
+        {
+          "id": 100207,
+          "name": "HD - Movies",
+          "subCategories": []
+        },
+        {
+          "id": 100208,
+          "name": "HD - TV shows",
+          "subCategories": []
+        },
+        {
+          "id": 100209,
+          "name": "3D",
+          "subCategories": []
+        },
+        {
+          "id": 100210,
+          "name": "CAM/TS",
+          "subCategories": []
+        },
+        {
+          "id": 100211,
+          "name": "UHD/4k - Movies",
+          "subCategories": []
+        },
+        {
+          "id": 100212,
+          "name": "UHD/4k - TV shows",
+          "subCategories": []
+        },
+        {
+          "id": 100299,
+          "name": "Video Other",
+          "subCategories": []
+        },
+        {
+          "id": 4000,
+          "name": "PC",
+          "subCategories": [
+            {
+              "id": 4030,
+              "name": "PC/Mac",
+              "subCategories": []
+            },
+            {
+              "id": 4040,
+              "name": "PC/Mobile-Other",
+              "subCategories": []
+            },
+            {
+              "id": 4060,
+              "name": "PC/Mobile-iOS",
+              "subCategories": []
+            },
+            {
+              "id": 4070,
+              "name": "PC/Mobile-Android",
+              "subCategories": []
+            },
+            {
+              "id": 4050,
+              "name": "PC/Games",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 100300,
+          "name": "Applications",
+          "subCategories": []
+        },
+        {
+          "id": 100301,
+          "name": "Windows",
+          "subCategories": []
+        },
+        {
+          "id": 100302,
+          "name": "Mac",
+          "subCategories": []
+        },
+        {
+          "id": 100303,
+          "name": "UNIX",
+          "subCategories": []
+        },
+        {
+          "id": 100304,
+          "name": "Handheld",
+          "subCategories": []
+        },
+        {
+          "id": 100305,
+          "name": "IOS (iPad/iPhone)",
+          "subCategories": []
+        },
+        {
+          "id": 100306,
+          "name": "Android",
+          "subCategories": []
+        },
+        {
+          "id": 100399,
+          "name": "Other OS",
+          "subCategories": []
+        },
+        {
+          "id": 1000,
+          "name": "Console",
+          "subCategories": [
+            {
+              "id": 1180,
+              "name": "Console/PS4",
+              "subCategories": []
+            },
+            {
+              "id": 1040,
+              "name": "Console/XBox",
+              "subCategories": []
+            },
+            {
+              "id": 1030,
+              "name": "Console/Wii",
+              "subCategories": []
+            },
+            {
+              "id": 1090,
+              "name": "Console/Other",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 100400,
+          "name": "Games",
+          "subCategories": []
+        },
+        {
+          "id": 100401,
+          "name": "PC",
+          "subCategories": []
+        },
+        {
+          "id": 100402,
+          "name": "Mac",
+          "subCategories": []
+        },
+        {
+          "id": 100403,
+          "name": "PSx",
+          "subCategories": []
+        },
+        {
+          "id": 100404,
+          "name": "XBOX360",
+          "subCategories": []
+        },
+        {
+          "id": 100405,
+          "name": "Wii",
+          "subCategories": []
+        },
+        {
+          "id": 100406,
+          "name": "Handheld",
+          "subCategories": []
+        },
+        {
+          "id": 100407,
+          "name": "IOS (iPad/iPhone)",
+          "subCategories": []
+        },
+        {
+          "id": 100408,
+          "name": "Android",
+          "subCategories": []
+        },
+        {
+          "id": 100499,
+          "name": "Games Other",
+          "subCategories": []
+        },
+        {
+          "id": 6000,
+          "name": "XXX",
+          "subCategories": [
+            {
+              "id": 6010,
+              "name": "XXX/DVD",
+              "subCategories": []
+            },
+            {
+              "id": 6060,
+              "name": "XXX/ImageSet",
+              "subCategories": []
+            },
+            {
+              "id": 6040,
+              "name": "XXX/x264",
+              "subCategories": []
+            },
+            {
+              "id": 6045,
+              "name": "XXX/UHD",
+              "subCategories": []
+            },
+            {
+              "id": 6070,
+              "name": "XXX/Other",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 100500,
+          "name": "Porn",
+          "subCategories": []
+        },
+        {
+          "id": 100501,
+          "name": "Movies",
+          "subCategories": []
+        },
+        {
+          "id": 100502,
+          "name": "Movies DVDR",
+          "subCategories": []
+        },
+        {
+          "id": 100503,
+          "name": "Pictures",
+          "subCategories": []
+        },
+        {
+          "id": 100504,
+          "name": "Games",
+          "subCategories": []
+        },
+        {
+          "id": 100505,
+          "name": "HD - Movies",
+          "subCategories": []
+        },
+        {
+          "id": 100506,
+          "name": "Movie Clips",
+          "subCategories": []
+        },
+        {
+          "id": 100507,
+          "name": "UHD/4k - Movies",
+          "subCategories": []
+        },
+        {
+          "id": 100599,
+          "name": "Porn other",
+          "subCategories": []
+        },
+        {
+          "id": 8000,
+          "name": "Other",
+          "subCategories": []
+        },
+        {
+          "id": 100600,
+          "name": "Other",
+          "subCategories": []
+        },
+        {
+          "id": 7000,
+          "name": "Books",
+          "subCategories": [
+            {
+              "id": 7020,
+              "name": "Books/EBook",
+              "subCategories": []
+            },
+            {
+              "id": 7030,
+              "name": "Books/Comics",
+              "subCategories": []
+            },
+            {
+              "id": 7050,
+              "name": "Books/Other",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 100601,
+          "name": "E-books",
+          "subCategories": []
+        },
+        {
+          "id": 100602,
+          "name": "Comics",
+          "subCategories": []
+        },
+        {
+          "id": 100603,
+          "name": "Pictures",
+          "subCategories": []
+        },
+        {
+          "id": 100604,
+          "name": "Covers",
+          "subCategories": []
+        },
+        {
+          "id": 100605,
+          "name": "Physibles",
+          "subCategories": []
+        },
+        {
+          "id": 100699,
+          "name": "Other Other",
+          "subCategories": []
+        }
+      ],
+      "supportsRawSearch": false,
+      "searchParams": [
+        "q",
+        "q"
+      ],
+      "tvSearchParams": [
+        "q",
+        "season",
+        "ep"
+      ],
+      "movieSearchParams": [
+        "q"
+      ],
+      "musicSearchParams": [
+        "q"
+      ],
+      "bookSearchParams": [
+        "q"
+      ]
+    },
+    "priority": 25,
+    "downloadClientId": 0,
+    "added": "2024-02-09T07:23:58Z",
+    "sortName": "pirate bay",
+    "name": "The Pirate Bay",
+    "fields": [
+      {
+        "order": 0,
+        "name": "definitionFile",
+        "value": "thepiratebay",
+        "type": "textbox",
+        "advanced": false,
+        "hidden": "hidden",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 1,
+        "name": "baseUrl",
+        "label": "Base Url",
+        "helpText": "Select which base url Prowlarr will use for requests to the site",
+        "type": "select",
+        "advanced": false,
+        "selectOptionsProviderAction": "getUrls",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 2,
+        "name": "baseSettings.queryLimit",
+        "label": "Query Limit",
+        "helpText": "The number of max queries as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 3,
+        "name": "baseSettings.grabLimit",
+        "label": "Grab Limit",
+        "helpText": "The number of max grabs as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 4,
+        "name": "baseSettings.limitsUnit",
+        "label": "Limits Unit",
+        "helpText": "The unit of time for counting limits per indexer",
+        "value": 0,
+        "type": "select",
+        "advanced": true,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "Day",
+            "order": 0,
+            "hint": "(0)"
+          },
+          {
+            "value": 1,
+            "name": "Hour",
+            "order": 1,
+            "hint": "(1)"
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 5,
+        "name": "torrentBaseSettings.appMinimumSeeders",
+        "label": "Apps Minimum Seeders",
+        "helpText": "Minimum seeders required by the Applications for the indexer to grab, empty is Sync profile's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 6,
+        "name": "torrentBaseSettings.seedRatio",
+        "label": "Seed Ratio",
+        "helpText": "The ratio a torrent should reach before stopping, empty uses the download client's default. Ratio should be at least 1.0 and follow the indexers rules",
+        "type": "number",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": true
+      },
+      {
+        "order": 7,
+        "name": "torrentBaseSettings.seedTime",
+        "label": "Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a torrent should be seeded before stopping, empty uses the download client's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 8,
+        "name": "torrentBaseSettings.packSeedTime",
+        "label": "Pack Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a pack (season or discography) torrent should be seeded before stopping, empty is app's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 9,
+        "name": "torrentBaseSettings.preferMagnetUrl",
+        "label": "Prefer Magnet URL",
+        "helpText": "When enabled, this indexer will prefer the use of magnet URLs for grabs with fallback to torrent links",
+        "value": false,
+        "type": "checkbox",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 0,
+        "name": "apiurl",
+        "label": "API URL",
+        "value": "apibay.org",
+        "type": "textbox",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 1,
+        "name": "top100",
+        "label": "Top100",
+        "value": 6,
+        "type": "select",
+        "advanced": false,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "Audio",
+            "order": 0
+          },
+          {
+            "value": 1,
+            "name": "Movies/TV",
+            "order": 0
+          },
+          {
+            "value": 2,
+            "name": "Apps",
+            "order": 0
+          },
+          {
+            "value": 3,
+            "name": "Games",
+            "order": 0
+          },
+          {
+            "value": 4,
+            "name": "XXX",
+            "order": 0
+          },
+          {
+            "value": 5,
+            "name": "Books",
+            "order": 0
+          },
+          {
+            "value": 6,
+            "name": "All",
+            "order": 0
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 2,
+        "name": "info_top100",
+        "label": "About the top100 selection",
+        "value": "TPB indexer uses <b>top100_recent</b> for its <i>TEST</i> and <i>keyword-less</i> searches. However TPB will often only include Movies and TV in its top100_recent list which makes setting up Lidarr for Audio or other similar *Arr apps problematic. By changing the top100 selector you will make the indexer use a more focused top100 for the category group your *Arr app uses.",
+        "type": "info",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 3,
+        "name": "uploader",
+        "label": "Filter by Uploader",
+        "type": "textbox",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 4,
+        "name": "info_uploader",
+        "label": "About filtering by Uploader",
+        "value": "You can filter by Uploader by entering a Case Sensitive username, or leave empty to get all results.<br>Note: this is the username of the Uploader and not the Groupname that often show up at the end of TPB titles, eg -MeGusta.",
+        "type": "info",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": false
+      }
+    ],
+    "implementationName": "Cardigann",
+    "implementation": "Cardigann",
+    "configContract": "CardigannSettings",
+    "infoLink": "https://wiki.servarr.com/prowlarr/supported-indexers#thepiratebay",
+    "tags": [],
+    "id": 1
+  },
+  {
+    "indexerUrls": [
+      "https://www7.torrent9.to/"
+    ],
+    "legacyUrls": [
+      "https://www.torrent9.pl/",
+      "https://www.torrent9.fi/",
+      "https://www.torrent9.is/",
+      "https://torrent9.li/",
+      "https://www.oxtorrent.me/",
+      "https://www.torrent9.gg/",
+      "https://www.torrent9.fm/",
+      "https://torrent9.se/",
+      "https://www.torrent9.se/",
+      "https://ww1.torrent9.fm/",
+      "https://www.torrent9.zone/",
+      "https://torrent9.to/",
+      "https://ww2.torrent9.to/",
+      "https://www5.torrent9.to/",
+      "https://www.torrent9.club/",
+      "https://www6.torrent9.to/",
+      "https://torrent9.la/"
+    ],
+    "definitionName": "torrent9",
+    "description": "Torrent9 is a FRENCH Public site for MOVIES / TV / GENERAL",
+    "language": "fr-FR",
+    "encoding": "Unicode (UTF-8)",
+    "enable": true,
+    "redirect": false,
+    "supportsRss": true,
+    "supportsSearch": true,
+    "supportsRedirect": false,
+    "supportsPagination": false,
+    "appProfileId": 1,
+    "protocol": "torrent",
+    "privacy": "public",
+    "capabilities": {
+      "limitsMax": 100,
+      "limitsDefault": 100,
+      "categories": [
+        {
+          "id": 2000,
+          "name": "Movies",
+          "subCategories": []
+        },
+        {
+          "id": 131681,
+          "name": "Movies",
+          "subCategories": []
+        },
+        {
+          "id": 5000,
+          "name": "TV",
+          "subCategories": []
+        },
+        {
+          "id": 117804,
+          "name": "TV",
+          "subCategories": []
+        },
+        {
+          "id": 3000,
+          "name": "Audio",
+          "subCategories": []
+        },
+        {
+          "id": 106099,
+          "name": "Music",
+          "subCategories": []
+        },
+        {
+          "id": 7000,
+          "name": "Books",
+          "subCategories": []
+        },
+        {
+          "id": 113570,
+          "name": "Books",
+          "subCategories": []
+        },
+        {
+          "id": 4000,
+          "name": "PC",
+          "subCategories": [
+            {
+              "id": 4050,
+              "name": "PC/Games",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 117202,
+          "name": "Software",
+          "subCategories": []
+        },
+        {
+          "id": 159776,
+          "name": "PC Games",
+          "subCategories": []
+        },
+        {
+          "id": 8000,
+          "name": "Other",
+          "subCategories": []
+        },
+        {
+          "id": 138096,
+          "name": "Other",
+          "subCategories": []
+        }
+      ],
+      "supportsRawSearch": true,
+      "searchParams": [
+        "q",
+        "q"
+      ],
+      "tvSearchParams": [
+        "q",
+        "season",
+        "ep"
+      ],
+      "movieSearchParams": [
+        "q"
+      ],
+      "musicSearchParams": [
+        "q"
+      ],
+      "bookSearchParams": [
+        "q"
+      ]
+    },
+    "priority": 25,
+    "downloadClientId": 0,
+    "added": "2026-04-02T08:47:19Z",
+    "sortName": "torrent9",
+    "name": "Torrent9",
+    "fields": [
+      {
+        "order": 0,
+        "name": "definitionFile",
+        "value": "torrent9",
+        "type": "textbox",
+        "advanced": false,
+        "hidden": "hidden",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 1,
+        "name": "baseUrl",
+        "label": "Base Url",
+        "helpText": "Select which base url Prowlarr will use for requests to the site",
+        "type": "select",
+        "advanced": false,
+        "selectOptionsProviderAction": "getUrls",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 2,
+        "name": "baseSettings.queryLimit",
+        "label": "Query Limit",
+        "helpText": "The number of max queries as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 3,
+        "name": "baseSettings.grabLimit",
+        "label": "Grab Limit",
+        "helpText": "The number of max grabs as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 4,
+        "name": "baseSettings.limitsUnit",
+        "label": "Limits Unit",
+        "helpText": "The unit of time for counting limits per indexer",
+        "value": 0,
+        "type": "select",
+        "advanced": true,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "Day",
+            "order": 0,
+            "hint": "(0)"
+          },
+          {
+            "value": 1,
+            "name": "Hour",
+            "order": 1,
+            "hint": "(1)"
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 5,
+        "name": "torrentBaseSettings.appMinimumSeeders",
+        "label": "Apps Minimum Seeders",
+        "helpText": "Minimum seeders required by the Applications for the indexer to grab, empty is Sync profile's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 6,
+        "name": "torrentBaseSettings.seedRatio",
+        "label": "Seed Ratio",
+        "helpText": "The ratio a torrent should reach before stopping, empty uses the download client's default. Ratio should be at least 1.0 and follow the indexers rules",
+        "type": "number",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": true
+      },
+      {
+        "order": 7,
+        "name": "torrentBaseSettings.seedTime",
+        "label": "Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a torrent should be seeded before stopping, empty uses the download client's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 8,
+        "name": "torrentBaseSettings.packSeedTime",
+        "label": "Pack Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a pack (season or discography) torrent should be seeded before stopping, empty is app's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 9,
+        "name": "torrentBaseSettings.preferMagnetUrl",
+        "label": "Prefer Magnet URL",
+        "helpText": "When enabled, this indexer will prefer the use of magnet URLs for grabs with fallback to torrent links",
+        "value": false,
+        "type": "checkbox",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 0,
+        "name": "info_flaresolverr",
+        "label": "FlareSolverr Info",
+        "helpLink": "https://wiki.servarr.com/prowlarr/faq#can-i-use-flaresolverr-indexers",
+        "value": "This site may use Cloudflare DDoS Protection, therefore Prowlarr requires <a href=\"https://wiki.servarr.com/prowlarr/faq#can-i-use-flaresolverr-indexers\" target=\"_blank\" rel=\"noreferrer\">FlareSolverr</a> to access it.",
+        "type": "info",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 1,
+        "name": "multilang",
+        "label": "Replace MULTi by another language in release name",
+        "value": false,
+        "type": "checkbox",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 2,
+        "name": "multilanguage",
+        "label": "Replace MULTi by this language",
+        "value": 1,
+        "type": "select",
+        "advanced": false,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "ENGLISH",
+            "order": 0
+          },
+          {
+            "value": 1,
+            "name": "FRENCH",
+            "order": 0
+          },
+          {
+            "value": 2,
+            "name": "MULTi ENGLISH",
+            "order": 0
+          },
+          {
+            "value": 3,
+            "name": "MULTi FRENCH",
+            "order": 0
+          },
+          {
+            "value": 4,
+            "name": "MULTi VOSTFR",
+            "order": 0
+          },
+          {
+            "value": 5,
+            "name": "VOSTFR",
+            "order": 0
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 3,
+        "name": "vostfr",
+        "label": "Replace VOSTFR and SUBFRENCH with ENGLISH",
+        "value": false,
+        "type": "checkbox",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 4,
+        "name": "sort",
+        "label": "Sort requested from site (Only works for searches with Keywords)",
+        "value": 0,
+        "type": "select",
+        "advanced": false,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "best",
+            "order": 0
+          },
+          {
+            "value": 1,
+            "name": "created asc",
+            "order": 0
+          },
+          {
+            "value": 2,
+            "name": "created desc",
+            "order": 0
+          },
+          {
+            "value": 3,
+            "name": "title asc",
+            "order": 0
+          },
+          {
+            "value": 4,
+            "name": "title desc",
+            "order": 0
+          },
+          {
+            "value": 5,
+            "name": "size asc",
+            "order": 0
+          },
+          {
+            "value": 6,
+            "name": "size desc",
+            "order": 0
+          },
+          {
+            "value": 7,
+            "name": "seeders asc",
+            "order": 0
+          },
+          {
+            "value": 8,
+            "name": "seeders desc",
+            "order": 0
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      }
+    ],
+    "implementationName": "Cardigann",
+    "implementation": "Cardigann",
+    "configContract": "CardigannSettings",
+    "infoLink": "https://wiki.servarr.com/prowlarr/supported-indexers#torrent9",
+    "tags": [],
+    "id": 27
+  },
+  {
+    "indexerUrls": [
+      "https://www.torrentdownload.info/"
+    ],
+    "legacyUrls": [
+      "https://torrentdownload.mrunblock.bond/",
+      "https://torrentdownload.nocensor.cloud/",
+      "https://torrentdownload.unblockit.download/"
+    ],
+    "definitionName": "torrentdownload",
+    "description": "TorrentDownload is a Public torrent meta-search engine",
+    "language": "en-US",
+    "encoding": "Unicode (UTF-8)",
+    "enable": true,
+    "redirect": false,
+    "supportsRss": true,
+    "supportsSearch": true,
+    "supportsRedirect": false,
+    "supportsPagination": false,
+    "appProfileId": 1,
+    "protocol": "torrent",
+    "privacy": "public",
+    "capabilities": {
+      "limitsMax": 100,
+      "limitsDefault": 100,
+      "categories": [
+        {
+          "id": 6000,
+          "name": "XXX",
+          "subCategories": []
+        },
+        {
+          "id": 129719,
+          "name": "Adult",
+          "subCategories": []
+        },
+        {
+          "id": 155049,
+          "name": "Adult Porn Animation/Hentai",
+          "subCategories": []
+        },
+        {
+          "id": 125490,
+          "name": "Adult Porn Games",
+          "subCategories": []
+        },
+        {
+          "id": 157624,
+          "name": "Adult Porn HD Video",
+          "subCategories": []
+        },
+        {
+          "id": 109047,
+          "name": "Adult Porn Pictures",
+          "subCategories": []
+        },
+        {
+          "id": 134439,
+          "name": "Adult Porn Video",
+          "subCategories": []
+        },
+        {
+          "id": 5000,
+          "name": "TV",
+          "subCategories": [
+            {
+              "id": 5070,
+              "name": "TV/Anime",
+              "subCategories": []
+            },
+            {
+              "id": 5080,
+              "name": "TV/Documentary",
+              "subCategories": []
+            },
+            {
+              "id": 5050,
+              "name": "TV/Other",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 146065,
+          "name": "Anime",
+          "subCategories": []
+        },
+        {
+          "id": 125620,
+          "name": "Anime Other",
+          "subCategories": []
+        },
+        {
+          "id": 164586,
+          "name": "Anime English translated",
+          "subCategories": []
+        },
+        {
+          "id": 139278,
+          "name": "Anime Hentai",
+          "subCategories": []
+        },
+        {
+          "id": 158058,
+          "name": "Anime One Piece",
+          "subCategories": []
+        },
+        {
+          "id": 4000,
+          "name": "PC",
+          "subCategories": [
+            {
+              "id": 4010,
+              "name": "PC/0day",
+              "subCategories": []
+            },
+            {
+              "id": 4070,
+              "name": "PC/Mobile-Android",
+              "subCategories": []
+            },
+            {
+              "id": 4050,
+              "name": "PC/Games",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 151062,
+          "name": "Applications",
+          "subCategories": []
+        },
+        {
+          "id": 165079,
+          "name": "Applications Android",
+          "subCategories": []
+        },
+        {
+          "id": 144435,
+          "name": "Applications Windows",
+          "subCategories": []
+        },
+        {
+          "id": 3000,
+          "name": "Audio",
+          "subCategories": [
+            {
+              "id": 3030,
+              "name": "Audio/Audiobook",
+              "subCategories": []
+            },
+            {
+              "id": 3040,
+              "name": "Audio/Lossless",
+              "subCategories": []
+            },
+            {
+              "id": 3010,
+              "name": "Audio/MP3",
+              "subCategories": []
+            },
+            {
+              "id": 3020,
+              "name": "Audio/Video",
+              "subCategories": []
+            },
+            {
+              "id": 3050,
+              "name": "Audio/Other",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 160428,
+          "name": "Books Audiobooks",
+          "subCategories": []
+        },
+        {
+          "id": 115634,
+          "name": "Books Audiobooks",
+          "subCategories": []
+        },
+        {
+          "id": 153068,
+          "name": "Audio Lossless",
+          "subCategories": []
+        },
+        {
+          "id": 116007,
+          "name": "Audio Music",
+          "subCategories": []
+        },
+        {
+          "id": 7000,
+          "name": "Books",
+          "subCategories": [
+            {
+              "id": 7030,
+              "name": "Books/Comics",
+              "subCategories": []
+            },
+            {
+              "id": 7020,
+              "name": "Books/EBook",
+              "subCategories": []
+            },
+            {
+              "id": 7010,
+              "name": "Books/Mags",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 158575,
+          "name": "Books Academic",
+          "subCategories": []
+        },
+        {
+          "id": 117509,
+          "name": "Books Audiobooks",
+          "subCategories": []
+        },
+        {
+          "id": 145689,
+          "name": "Books Comics",
+          "subCategories": []
+        },
+        {
+          "id": 112812,
+          "name": "Books Ebooks",
+          "subCategories": []
+        },
+        {
+          "id": 147656,
+          "name": "Books Educational",
+          "subCategories": []
+        },
+        {
+          "id": 124764,
+          "name": "Books Fiction",
+          "subCategories": []
+        },
+        {
+          "id": 126347,
+          "name": "Books Magazines",
+          "subCategories": []
+        },
+        {
+          "id": 165359,
+          "name": "Books Nonfiction",
+          "subCategories": []
+        },
+        {
+          "id": 100749,
+          "name": "Books Textbooks",
+          "subCategories": []
+        },
+        {
+          "id": 122878,
+          "name": "Books Ebooks",
+          "subCategories": []
+        },
+        {
+          "id": 1000,
+          "name": "Console",
+          "subCategories": []
+        },
+        {
+          "id": 136409,
+          "name": "Games",
+          "subCategories": []
+        },
+        {
+          "id": 101207,
+          "name": "Games PC",
+          "subCategories": []
+        },
+        {
+          "id": 147418,
+          "name": "Games Windows",
+          "subCategories": []
+        },
+        {
+          "id": 2000,
+          "name": "Movies",
+          "subCategories": [
+            {
+              "id": 2060,
+              "name": "Movies/3D",
+              "subCategories": []
+            },
+            {
+              "id": 2020,
+              "name": "Movies/Other",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 100467,
+          "name": "Movies",
+          "subCategories": []
+        },
+        {
+          "id": 128776,
+          "name": "Movies 3D Movies",
+          "subCategories": []
+        },
+        {
+          "id": 135672,
+          "name": "Movies Action",
+          "subCategories": []
+        },
+        {
+          "id": 133051,
+          "name": "Movies Adventure",
+          "subCategories": []
+        },
+        {
+          "id": 120233,
+          "name": "Movies Animation",
+          "subCategories": []
+        },
+        {
+          "id": 106958,
+          "name": "Movies Bollywood",
+          "subCategories": []
+        },
+        {
+          "id": 112170,
+          "name": "Movies Comedy",
+          "subCategories": []
+        },
+        {
+          "id": 108211,
+          "name": "Movies Concerts",
+          "subCategories": []
+        },
+        {
+          "id": 104516,
+          "name": "Movies Crime",
+          "subCategories": []
+        },
+        {
+          "id": 133730,
+          "name": "Movies Documentary",
+          "subCategories": []
+        },
+        {
+          "id": 150328,
+          "name": "Movies Drama",
+          "subCategories": []
+        },
+        {
+          "id": 122149,
+          "name": "Movies Dubbed Movies",
+          "subCategories": []
+        },
+        {
+          "id": 163528,
+          "name": "Movies Fantasy",
+          "subCategories": []
+        },
+        {
+          "id": 157842,
+          "name": "Movies Highres Movies",
+          "subCategories": []
+        },
+        {
+          "id": 124884,
+          "name": "Movies Horror",
+          "subCategories": []
+        },
+        {
+          "id": 145985,
+          "name": "Movies Other",
+          "subCategories": []
+        },
+        {
+          "id": 101316,
+          "name": "Movies Musicvideos",
+          "subCategories": []
+        },
+        {
+          "id": 107093,
+          "name": "Movies Thriller",
+          "subCategories": []
+        },
+        {
+          "id": 104627,
+          "name": "Music",
+          "subCategories": []
+        },
+        {
+          "id": 107768,
+          "name": "Music Bollywood",
+          "subCategories": []
+        },
+        {
+          "id": 112206,
+          "name": "Music Compilation / Various Artists (VA)",
+          "subCategories": []
+        },
+        {
+          "id": 161472,
+          "name": "Music FLAC",
+          "subCategories": []
+        },
+        {
+          "id": 116237,
+          "name": "Music Hardrock",
+          "subCategories": []
+        },
+        {
+          "id": 154714,
+          "name": "Music Hip Hop",
+          "subCategories": []
+        },
+        {
+          "id": 148876,
+          "name": "Music Lossless",
+          "subCategories": []
+        },
+        {
+          "id": 103908,
+          "name": "Music Mp3",
+          "subCategories": []
+        },
+        {
+          "id": 164906,
+          "name": "Music R&B",
+          "subCategories": []
+        },
+        {
+          "id": 145681,
+          "name": "Music Rap",
+          "subCategories": []
+        },
+        {
+          "id": 137445,
+          "name": "Music Soundtracks",
+          "subCategories": []
+        },
+        {
+          "id": 102524,
+          "name": "Music Trance House Dance",
+          "subCategories": []
+        },
+        {
+          "id": 8000,
+          "name": "Other",
+          "subCategories": [
+            {
+              "id": 8010,
+              "name": "Other/Misc",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 127246,
+          "name": "Other",
+          "subCategories": []
+        },
+        {
+          "id": 115776,
+          "name": "Other Comics",
+          "subCategories": []
+        },
+        {
+          "id": 148364,
+          "name": "Other Ebooks",
+          "subCategories": []
+        },
+        {
+          "id": 103485,
+          "name": "Other Tutorials",
+          "subCategories": []
+        },
+        {
+          "id": 138214,
+          "name": "Other Unsorted",
+          "subCategories": []
+        },
+        {
+          "id": 157074,
+          "name": "Other XXX",
+          "subCategories": []
+        },
+        {
+          "id": 129561,
+          "name": "Pictures Other",
+          "subCategories": []
+        },
+        {
+          "id": 134802,
+          "name": "Pictures Wallpapers",
+          "subCategories": []
+        },
+        {
+          "id": 149728,
+          "name": "Series",
+          "subCategories": []
+        },
+        {
+          "id": 153402,
+          "name": "Software",
+          "subCategories": []
+        },
+        {
+          "id": 143862,
+          "name": "TV",
+          "subCategories": []
+        },
+        {
+          "id": 144345,
+          "name": "TV BBC",
+          "subCategories": []
+        },
+        {
+          "id": 100795,
+          "name": "TV Ellen DeGeneres",
+          "subCategories": []
+        },
+        {
+          "id": 144174,
+          "name": "TV Other",
+          "subCategories": []
+        },
+        {
+          "id": 105852,
+          "name": "TV shows",
+          "subCategories": []
+        },
+        {
+          "id": 131655,
+          "name": "Television",
+          "subCategories": []
+        },
+        {
+          "id": 158611,
+          "name": "Movies Video Mobile",
+          "subCategories": []
+        },
+        {
+          "id": 145382,
+          "name": "Video Movies",
+          "subCategories": []
+        },
+        {
+          "id": 102960,
+          "name": "Video Music",
+          "subCategories": []
+        },
+        {
+          "id": 126537,
+          "name": "XXX",
+          "subCategories": []
+        },
+        {
+          "id": 108207,
+          "name": "XXX HD Video",
+          "subCategories": []
+        },
+        {
+          "id": 151234,
+          "name": "XXX Hentai",
+          "subCategories": []
+        },
+        {
+          "id": 161316,
+          "name": "XXX Pictures",
+          "subCategories": []
+        },
+        {
+          "id": 117583,
+          "name": "XXX Video",
+          "subCategories": []
+        }
+      ],
+      "supportsRawSearch": false,
+      "searchParams": [
+        "q",
+        "q"
+      ],
+      "tvSearchParams": [
+        "q",
+        "season",
+        "ep"
+      ],
+      "movieSearchParams": [
+        "q"
+      ],
+      "musicSearchParams": [
+        "q"
+      ],
+      "bookSearchParams": [
+        "q"
+      ]
+    },
+    "priority": 25,
+    "downloadClientId": 0,
+    "added": "2026-01-04T21:57:55Z",
+    "sortName": "torrentdownload",
+    "name": "TorrentDownload",
+    "fields": [
+      {
+        "order": 0,
+        "name": "definitionFile",
+        "value": "torrentdownload",
+        "type": "textbox",
+        "advanced": false,
+        "hidden": "hidden",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 1,
+        "name": "baseUrl",
+        "label": "Base Url",
+        "helpText": "Select which base url Prowlarr will use for requests to the site",
+        "type": "select",
+        "advanced": false,
+        "selectOptionsProviderAction": "getUrls",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 2,
+        "name": "baseSettings.queryLimit",
+        "label": "Query Limit",
+        "helpText": "The number of max queries as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 3,
+        "name": "baseSettings.grabLimit",
+        "label": "Grab Limit",
+        "helpText": "The number of max grabs as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 4,
+        "name": "baseSettings.limitsUnit",
+        "label": "Limits Unit",
+        "helpText": "The unit of time for counting limits per indexer",
+        "value": 0,
+        "type": "select",
+        "advanced": true,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "Day",
+            "order": 0,
+            "hint": "(0)"
+          },
+          {
+            "value": 1,
+            "name": "Hour",
+            "order": 1,
+            "hint": "(1)"
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 5,
+        "name": "torrentBaseSettings.appMinimumSeeders",
+        "label": "Apps Minimum Seeders",
+        "helpText": "Minimum seeders required by the Applications for the indexer to grab, empty is Sync profile's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 6,
+        "name": "torrentBaseSettings.seedRatio",
+        "label": "Seed Ratio",
+        "helpText": "The ratio a torrent should reach before stopping, empty uses the download client's default. Ratio should be at least 1.0 and follow the indexers rules",
+        "type": "number",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": true
+      },
+      {
+        "order": 7,
+        "name": "torrentBaseSettings.seedTime",
+        "label": "Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a torrent should be seeded before stopping, empty uses the download client's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 8,
+        "name": "torrentBaseSettings.packSeedTime",
+        "label": "Pack Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a pack (season or discography) torrent should be seeded before stopping, empty is app's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 9,
+        "name": "torrentBaseSettings.preferMagnetUrl",
+        "label": "Prefer Magnet URL",
+        "helpText": "When enabled, this indexer will prefer the use of magnet URLs for grabs with fallback to torrent links",
+        "value": false,
+        "type": "checkbox",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 0,
+        "name": "sort",
+        "label": "Sort requested from site (Applies only to Search with Keywords)",
+        "value": 1,
+        "type": "select",
+        "advanced": false,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "seeders",
+            "order": 0
+          },
+          {
+            "value": 1,
+            "name": "created",
+            "order": 0
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      }
+    ],
+    "implementationName": "Cardigann",
+    "implementation": "Cardigann",
+    "configContract": "CardigannSettings",
+    "infoLink": "https://wiki.servarr.com/prowlarr/supported-indexers#torrentdownload",
+    "tags": [],
+    "id": 20
+  },
+  {
+    "indexerUrls": [
+      "https://uindex.org/"
+    ],
+    "legacyUrls": [],
+    "definitionName": "uindex",
+    "description": "Uindex is a Public Torrent Tracker for MOVIES / TV / MUSIC / GENERAL",
+    "language": "en-US",
+    "encoding": "Unicode (UTF-8)",
+    "enable": true,
+    "redirect": false,
+    "supportsRss": true,
+    "supportsSearch": true,
+    "supportsRedirect": false,
+    "supportsPagination": false,
+    "appProfileId": 1,
+    "protocol": "torrent",
+    "privacy": "public",
+    "capabilities": {
+      "limitsMax": 100,
+      "limitsDefault": 100,
+      "categories": [
+        {
+          "id": 2000,
+          "name": "Movies",
+          "subCategories": []
+        },
+        {
+          "id": 100001,
+          "name": "Movies",
+          "subCategories": []
+        },
+        {
+          "id": 5000,
+          "name": "TV",
+          "subCategories": [
+            {
+              "id": 5070,
+              "name": "TV/Anime",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 100002,
+          "name": "TV",
+          "subCategories": []
+        },
+        {
+          "id": 1000,
+          "name": "Console",
+          "subCategories": []
+        },
+        {
+          "id": 100003,
+          "name": "Games",
+          "subCategories": []
+        },
+        {
+          "id": 3000,
+          "name": "Audio",
+          "subCategories": []
+        },
+        {
+          "id": 100004,
+          "name": "Music",
+          "subCategories": []
+        },
+        {
+          "id": 4000,
+          "name": "PC",
+          "subCategories": []
+        },
+        {
+          "id": 100005,
+          "name": "Apps",
+          "subCategories": []
+        },
+        {
+          "id": 6000,
+          "name": "XXX",
+          "subCategories": []
+        },
+        {
+          "id": 100006,
+          "name": "XXX",
+          "subCategories": []
+        },
+        {
+          "id": 100007,
+          "name": "Anime",
+          "subCategories": []
+        },
+        {
+          "id": 8000,
+          "name": "Other",
+          "subCategories": []
+        },
+        {
+          "id": 100008,
+          "name": "Other",
+          "subCategories": []
+        },
+        {
+          "id": 100000,
+          "name": "Other",
+          "subCategories": []
+        }
+      ],
+      "supportsRawSearch": false,
+      "searchParams": [
+        "q",
+        "q"
+      ],
+      "tvSearchParams": [
+        "q",
+        "season",
+        "ep"
+      ],
+      "movieSearchParams": [
+        "q"
+      ],
+      "musicSearchParams": [
+        "q"
+      ],
+      "bookSearchParams": []
+    },
+    "priority": 25,
+    "downloadClientId": 0,
+    "added": "2026-01-04T21:58:08Z",
+    "sortName": "uindex",
+    "name": "Uindex",
+    "fields": [
+      {
+        "order": 0,
+        "name": "definitionFile",
+        "value": "uindex",
+        "type": "textbox",
+        "advanced": false,
+        "hidden": "hidden",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 1,
+        "name": "baseUrl",
+        "label": "Base Url",
+        "helpText": "Select which base url Prowlarr will use for requests to the site",
+        "type": "select",
+        "advanced": false,
+        "selectOptionsProviderAction": "getUrls",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 2,
+        "name": "baseSettings.queryLimit",
+        "label": "Query Limit",
+        "helpText": "The number of max queries as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 3,
+        "name": "baseSettings.grabLimit",
+        "label": "Grab Limit",
+        "helpText": "The number of max grabs as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 4,
+        "name": "baseSettings.limitsUnit",
+        "label": "Limits Unit",
+        "helpText": "The unit of time for counting limits per indexer",
+        "value": 0,
+        "type": "select",
+        "advanced": true,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "Day",
+            "order": 0,
+            "hint": "(0)"
+          },
+          {
+            "value": 1,
+            "name": "Hour",
+            "order": 1,
+            "hint": "(1)"
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 5,
+        "name": "torrentBaseSettings.appMinimumSeeders",
+        "label": "Apps Minimum Seeders",
+        "helpText": "Minimum seeders required by the Applications for the indexer to grab, empty is Sync profile's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 6,
+        "name": "torrentBaseSettings.seedRatio",
+        "label": "Seed Ratio",
+        "helpText": "The ratio a torrent should reach before stopping, empty uses the download client's default. Ratio should be at least 1.0 and follow the indexers rules",
+        "type": "number",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": true
+      },
+      {
+        "order": 7,
+        "name": "torrentBaseSettings.seedTime",
+        "label": "Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a torrent should be seeded before stopping, empty uses the download client's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 8,
+        "name": "torrentBaseSettings.packSeedTime",
+        "label": "Pack Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a pack (season or discography) torrent should be seeded before stopping, empty is app's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 9,
+        "name": "torrentBaseSettings.preferMagnetUrl",
+        "label": "Prefer Magnet URL",
+        "helpText": "When enabled, this indexer will prefer the use of magnet URLs for grabs with fallback to torrent links",
+        "value": false,
+        "type": "checkbox",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 0,
+        "name": "info_flaresolverr",
+        "label": "FlareSolverr Info",
+        "helpLink": "https://wiki.servarr.com/prowlarr/faq#can-i-use-flaresolverr-indexers",
+        "value": "This site may use Cloudflare DDoS Protection, therefore Prowlarr requires <a href=\"https://wiki.servarr.com/prowlarr/faq#can-i-use-flaresolverr-indexers\" target=\"_blank\" rel=\"noreferrer\">FlareSolverr</a> to access it.",
+        "type": "info",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": false
+      }
+    ],
+    "implementationName": "Cardigann",
+    "implementation": "Cardigann",
+    "configContract": "CardigannSettings",
+    "infoLink": "https://wiki.servarr.com/prowlarr/supported-indexers#uindex",
+    "tags": [],
+    "id": 21
+  },
+  {
+    "indexerUrls": [
+      "https://yts.pw/",
+      "https://yts.ninjaproxy1.com/",
+      "https://yts.proxyninja.org/",
+      "https://yts.torrentbay.st/",
+      "https://yts.torrentsbay.org/"
+    ],
+    "legacyUrls": [
+      "https://yts.gg/",
+      "https://yts.bz/",
+      "https://yts.am/",
+      "https://yts.ag/",
+      "https://yts.lt/",
+      "https://yts.mx/",
+      "https://yts.mrunblock.bond/",
+      "https://yts.nocensor.cloud/",
+      "https://yts.unblockit.download/",
+      "https://yts.unblockninja.com/",
+      "https://yts.proxyninja.net/"
+    ],
+    "definitionName": "yts",
+    "description": "YTS is a Public torrent site specialising in HD movies of small size",
+    "language": "en-US",
+    "encoding": "Unicode (UTF-8)",
+    "enable": true,
+    "redirect": false,
+    "supportsRss": true,
+    "supportsSearch": true,
+    "supportsRedirect": false,
+    "supportsPagination": false,
+    "appProfileId": 1,
+    "protocol": "torrent",
+    "privacy": "public",
+    "capabilities": {
+      "limitsMax": 100,
+      "limitsDefault": 100,
+      "categories": [
+        {
+          "id": 2000,
+          "name": "Movies",
+          "subCategories": [
+            {
+              "id": 2040,
+              "name": "Movies/HD",
+              "subCategories": []
+            },
+            {
+              "id": 2045,
+              "name": "Movies/UHD",
+              "subCategories": []
+            },
+            {
+              "id": 2060,
+              "name": "Movies/3D",
+              "subCategories": []
+            }
+          ]
+        },
+        {
+          "id": 100045,
+          "name": "Movies/x264/720p",
+          "subCategories": []
+        },
+        {
+          "id": 100044,
+          "name": "Movies/x264/1080p",
+          "subCategories": []
+        },
+        {
+          "id": 100046,
+          "name": "Movies/x264/2160p",
+          "subCategories": []
+        },
+        {
+          "id": 100047,
+          "name": "Movies/x264/3D",
+          "subCategories": []
+        }
+      ],
+      "supportsRawSearch": false,
+      "searchParams": [
+        "q",
+        "q"
+      ],
+      "tvSearchParams": [],
+      "movieSearchParams": [
+        "q",
+        "imdbId"
+      ],
+      "musicSearchParams": [],
+      "bookSearchParams": []
+    },
+    "priority": 25,
+    "downloadClientId": 0,
+    "added": "2024-02-20T02:35:55Z",
+    "sortName": "yts",
+    "name": "YTS",
+    "fields": [
+      {
+        "order": 0,
+        "name": "definitionFile",
+        "value": "yts",
+        "type": "textbox",
+        "advanced": false,
+        "hidden": "hidden",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 1,
+        "name": "baseUrl",
+        "label": "Base Url",
+        "helpText": "Select which base url Prowlarr will use for requests to the site",
+        "type": "select",
+        "advanced": false,
+        "selectOptionsProviderAction": "getUrls",
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 2,
+        "name": "baseSettings.queryLimit",
+        "label": "Query Limit",
+        "helpText": "The number of max queries as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 3,
+        "name": "baseSettings.grabLimit",
+        "label": "Grab Limit",
+        "helpText": "The number of max grabs as specified by the respective unit that Prowlarr will allow to the site",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 4,
+        "name": "baseSettings.limitsUnit",
+        "label": "Limits Unit",
+        "helpText": "The unit of time for counting limits per indexer",
+        "value": 0,
+        "type": "select",
+        "advanced": true,
+        "selectOptions": [
+          {
+            "value": 0,
+            "name": "Day",
+            "order": 0,
+            "hint": "(0)"
+          },
+          {
+            "value": 1,
+            "name": "Hour",
+            "order": 1,
+            "hint": "(1)"
+          }
+        ],
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 5,
+        "name": "torrentBaseSettings.appMinimumSeeders",
+        "label": "Apps Minimum Seeders",
+        "helpText": "Minimum seeders required by the Applications for the indexer to grab, empty is Sync profile's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 6,
+        "name": "torrentBaseSettings.seedRatio",
+        "label": "Seed Ratio",
+        "helpText": "The ratio a torrent should reach before stopping, empty uses the download client's default. Ratio should be at least 1.0 and follow the indexers rules",
+        "type": "number",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": true
+      },
+      {
+        "order": 7,
+        "name": "torrentBaseSettings.seedTime",
+        "label": "Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a torrent should be seeded before stopping, empty uses the download client's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 8,
+        "name": "torrentBaseSettings.packSeedTime",
+        "label": "Pack Seed Time",
+        "unit": "minutes",
+        "helpText": "The time a pack (season or discography) torrent should be seeded before stopping, empty is app's default",
+        "type": "number",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 9,
+        "name": "torrentBaseSettings.preferMagnetUrl",
+        "label": "Prefer Magnet URL",
+        "helpText": "When enabled, this indexer will prefer the use of magnet URLs for grabs with fallback to torrent links",
+        "value": false,
+        "type": "checkbox",
+        "advanced": true,
+        "privacy": "normal",
+        "isFloat": false
+      },
+      {
+        "order": 0,
+        "name": "apiurl",
+        "label": "API URL",
+        "value": "movies-api.accel.li",
+        "type": "textbox",
+        "advanced": false,
+        "privacy": "normal",
+        "isFloat": false
+      }
+    ],
+    "implementationName": "Cardigann",
+    "implementation": "Cardigann",
+    "configContract": "CardigannSettings",
+    "infoLink": "https://wiki.servarr.com/prowlarr/supported-indexers#yts",
+    "tags": [],
+    "id": 9
+  }
+]
